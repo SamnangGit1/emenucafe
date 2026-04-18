@@ -1,0 +1,4 @@
+{
+  "buildCommand": "echo 'Install Flutter manually required'",
+  "outputDirectory": "build/web"
+}
